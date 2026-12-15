@@ -1,10 +1,9 @@
 # ContextVM (cvm)
 
-<p>
 ![TypeScript](https://img.shields.io/badge/-TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000)
 ![Node.js](https://img.shields.io/badge/-Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=000000)
 ![Vitest](https://img.shields.io/badge/-Vitest-111827?style=for-the-badge&logo=vitest&logoColor=white&labelColor=000000)
-</p>
+
 
 
 A context manager and local proxy for AI coding agents. It cuts token consumption by skeletonizing source code, squashing repetitive logs, truncating large JSON arrays, and pruning old session history.
